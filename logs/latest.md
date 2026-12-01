@@ -1,13 +1,13 @@
-# Help Scout sync — run 58
+# Help Scout sync — run 59
 
 | | |
 | --- | --- |
-| When | `2026-11-30T09:34:28Z` |
+| When | `2026-12-01T17:07:53Z` |
 | Mode | **FULL RUN** (full run) |
 | Trigger | `schedule` |
 | Commit | `4cc4e9580e1a68cb6fa6bfb78c6d3dd3e80f1959` |
 | Result | **failure** |
-| Run | https://github.com/pitchprint/docs/actions/runs/46391756237 |
+| Run | https://github.com/pitchprint/docs/actions/runs/46699415098 |
 
 ## Steps
 
@@ -42,7 +42,7 @@ Preflight passed.
 
 ```
 
-added 3 packages, and audited 4 packages in 452ms
+added 3 packages, and audited 4 packages in 584ms
 
 found 0 vulnerabilities
 ```
@@ -306,9 +306,16 @@ Injected 5/5 video embed(s) from scripts/videos.json.
 > helpscout-docs-client@1.0.0 drift
 > node scripts/report-drift.js
 
-## Help Scout drift — 3 article(s) need attention
+## Help Scout drift — 5 article(s) need attention
 
 These changed in Help Scout. The published docs are hand-written and were **not** modified — port anything worth keeping by hand, then run `npm run baseline` to acknowledge.
+
+### Edited in Help Scout (2)
+
+| Article | Published page | Size change |
+| --- | --- | --- |
+| How to create a clickable mask <br><code>tutorial/how-to-create-a-clickable-mask</code> | `docs/tutorial/how-to-create-a-clickable-mask.mdx` | +17 bytes |
+| Admin Design Editor <br><code>tutorial/design-editor</code> | `docs/tutorial/design-editor.mdx` | 0 bytes |
 
 ### New in Help Scout (3)
 
@@ -328,7 +335,7 @@ Converted copies for comparison are under `data/markdown/` (not committed).
 
 # Help Scout → repo registry
 
-Generated 2026-11-30 from `data/markdown/` and `docs/`.
+Generated 2026-12-01 from `data/markdown/` and `docs/`.
 
 | State | Count |
 | --- | --- |
