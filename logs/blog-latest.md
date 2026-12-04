@@ -1,14 +1,14 @@
-# Release notes to blog — run 273
+# Release notes to blog — run 274
 
 | | |
 | --- | --- |
-| When | `2026-12-04T08:57:04Z` |
+| When | `2026-12-04T17:37:35Z` |
 | Mode | **DRY RUN** (test schedule — always a dry run) |
 | Trigger | `schedule` |
 | Commit | `4cc4e9580e1a68cb6fa6bfb78c6d3dd3e80f1959` |
 | Result | **success** |
 | Quality gate | needs review |
-| Run | https://github.com/pitchprint/docs/actions/runs/47301958270 |
+| Run | https://github.com/pitchprint/docs/actions/runs/47388960718 |
 
 ## Steps
 
@@ -32,7 +32,7 @@
 
 ```
 
-added 3 packages, and audited 4 packages in 388ms
+added 3 packages, and audited 4 packages in 445ms
 
 found 0 vulnerabilities
 ```
