@@ -1,14 +1,14 @@
-# Release notes to blog — run 299
+# Release notes to blog — run 300
 
 | | |
 | --- | --- |
-| When | `2026-12-12T10:09:43Z` |
-| Mode | **DRY RUN** (test schedule — always a dry run) |
+| When | `2026-12-12T16:21:35Z` |
+| Mode | **FULL RUN** (scheduled daily run) |
 | Trigger | `schedule` |
 | Commit | `1fed87750c7b21fba9363f8692dd785315a0a080` |
 | Result | **success** |
 | Quality gate | needs review |
-| Run | https://github.com/pitchprint/docs/actions/runs/48961571326 |
+| Run | https://github.com/pitchprint/docs/actions/runs/48996971032 |
 
 ## Steps
 
@@ -19,11 +19,11 @@
 | Fetch feed | ok |
 | Benchmark | ok |
 | Preview | ok |
-| Branch guard | – |
-| Import | – |
-| Additions-only guard | – |
-| Broken links | – |
-| Pull request | – |
+| Branch guard | ok |
+| Import | ok |
+| Additions-only guard | ok |
+| Broken links | **FAILED** |
+| Pull request | ok |
 | Auto-merge | – |
 
 ## Output
@@ -32,7 +32,7 @@
 
 ```
 
-added 3 packages, and audited 4 packages in 567ms
+added 3 packages, and audited 4 packages in 579ms
 
 found 0 vulnerabilities
 ```
@@ -378,4 +378,103 @@ gap, and is flagged on every run.
 Needs review: at least one block was rejected or needs a person before merging.
 
 Dry run — nothing written. Re-run with --write to apply.
+```
+
+### ingest
+
+```
+
+> helpscout-docs-client@1.0.0 blog-sync
+> node scripts/ingest-blog-releases.mjs --write
+
+  skipped WK40-26 — already in blog/releases/2026.mdx
+  skipped WK26-26 — already in blog/releases/2026.mdx
+  skipped WK19-26 — already in blog/releases/2026.mdx
+  skipped WK12-26 — already in blog/releases/2026.mdx
+  skipped WK09-26 — already in blog/releases/2026.mdx
+  skipped WK48-25 — already in blog/releases/2025.mdx
+  skipped WK45-25 — already in blog/releases/2025.mdx
+  skipped WK41-25 — already in blog/releases/2025.mdx
+  skipped WK35-25 — already in blog/releases/2025.mdx
+  skipped WK32-25 — already in blog/releases/2025.mdx
+  skipped WK30-25 — already in blog/releases/2025.mdx
+  skipped WK23-25 — already in blog/releases/2025.mdx
+
+  NOTE  "Release WK26-47" was published 19 November 2026, which is WK47-26. Filed as WK47-26 — the digits in the post title look transposed.
+  NOTE  "Release WK26-40" was published 1 October 2026, which is WK40-26. Filed as WK40-26 — the digits in the post title look transposed.
+
+1 release note(s) on the blog but not in the docs:
+
+  WK47-26  19 November 2026
+    title     Release WK26-47
+    into      blog/releases/2026.mdx
+    source    https://blog.pitchprint.com/release-wk26-47/
+    fidelity  100% of the post's prose (floor 95%)
+    images    4
+    NEEDS     4 image(s) have no alt text
+    NEEDS     the bug-fix section is not wrapped in an <AccordionGroup>
+
+Needs review: at least one block was rejected or needs a person before merging.
+
+Downloading images…
+  got  /blog/images/2026/11/image-1.png
+  got  /blog/images/2026/11/image-2.png
+  got  /blog/images/2026/11/image-3.png
+  got  /blog/images/2026/11/image-4.png
+
+Written:
+  blog/releases/2026.mdx (+1)
+
+Every pre-existing release note is byte-for-byte unchanged (verified after writing).
+Gate: NEEDS REVIEW — a person must look at this before it merges.
+```
+
+### guard
+
+```
+Additions only — no published release note was modified or deleted.
+New images:
+  ?? blog/images/2026/11/
+```
+
+### links
+
+```
+
+> helpscout-docs-client@1.0.0 links
+> node scripts/check-links.mjs
+
+Running mint broken-links…
+
+7 reported in published content, 1 ignored outside docs/ and blog/
+
+7 NEW broken link(s) — these were not broken before:
+
+  docs/index.mdx
+    -> /docs/images/home/hero.png
+    -> /docs/images/home/modal.png
+    -> /docs/images/home/ai-generator.gif
+    -> /docs/images/home/data-form-new.png
+    -> /docs/images/home/smart-resize.png
+    -> /docs/images/home/transp-high-res.png
+    -> /docs/images/home/spark-new.png
+
+If these are genuine, fix the links. If they are more false positives,
+accept them with: npm run links -- --write
+```
+
+### pr
+
+```
+Switched to a new branch 'release-notes-sync'
+[release-notes-sync 482a955] Import release note(s) from the blog
+ 5 files changed, 64 insertions(+)
+ create mode 100644 blog/images/2026/11/image-1.png
+ create mode 100644 blog/images/2026/11/image-2.png
+ create mode 100644 blog/images/2026/11/image-3.png
+ create mode 100644 blog/images/2026/11/image-4.png
+To https://github.com/pitchprint/docs
+ + 4627586...482a955 release-notes-sync -> release-notes-sync (forced update)
+https://github.com/pitchprint/docs/pull/20
+Updated pull request #20.
 ```
