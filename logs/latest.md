@@ -1,13 +1,13 @@
-# Help Scout sync — run 70
+# Help Scout sync — run 71
 
 | | |
 | --- | --- |
-| When | `2026-12-13T14:14:18Z` |
+| When | `2026-12-14T15:22:45Z` |
 | Mode | **FULL RUN** (full run) |
 | Trigger | `schedule` |
 | Commit | `1fed87750c7b21fba9363f8692dd785315a0a080` |
 | Result | **failure** |
-| Run | https://github.com/pitchprint/docs/actions/runs/49120101234 |
+| Run | https://github.com/pitchprint/docs/actions/runs/49320770460 |
 
 ## Steps
 
@@ -42,7 +42,7 @@ Preflight passed.
 
 ```
 
-added 3 packages, and audited 4 packages in 422ms
+added 3 packages, and audited 4 packages in 416ms
 
 found 0 vulnerabilities
 ```
@@ -335,7 +335,7 @@ Converted copies for comparison are under `data/markdown/` (not committed).
 
 # Help Scout → repo registry
 
-Generated 2026-12-13 from `data/markdown/` and `docs/`.
+Generated 2026-12-14 from `data/markdown/` and `docs/`.
 
 | State | Count |
 | --- | --- |
