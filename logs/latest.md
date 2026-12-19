@@ -1,13 +1,13 @@
-# Help Scout sync — run 75
+# Help Scout sync — run 76
 
 | | |
 | --- | --- |
-| When | `2026-12-18T06:20:23Z` |
+| When | `2026-12-19T05:58:25Z` |
 | Mode | **FULL RUN** (full run) |
 | Trigger | `schedule` |
 | Commit | `1fed87750c7b21fba9363f8692dd785315a0a080` |
 | Result | **failure** |
-| Run | https://github.com/pitchprint/docs/actions/runs/50239092973 |
+| Run | https://github.com/pitchprint/docs/actions/runs/50451642556 |
 
 ## Steps
 
@@ -42,7 +42,7 @@ Preflight passed.
 
 ```
 
-added 3 packages, and audited 4 packages in 349ms
+added 3 packages, and audited 4 packages in 551ms
 
 found 0 vulnerabilities
 ```
@@ -306,15 +306,17 @@ Injected 5/5 video embed(s) from scripts/videos.json.
 > helpscout-docs-client@1.0.0 drift
 > node scripts/report-drift.js
 
-## Help Scout drift — 5 article(s) need attention
+## Help Scout drift — 7 article(s) need attention
 
 These changed in Help Scout. The published docs are hand-written and were **not** modified — port anything worth keeping by hand, then run `npm run baseline` to acknowledge.
 
-### Edited in Help Scout (2)
+### Edited in Help Scout (4)
 
 | Article | Published page | Size change |
 | --- | --- | --- |
+| Design Configuration <br><code>tutorial/design-configuration</code> | `docs/tutorial/design-configuration.mdx` | -17 bytes |
 | How to create a clickable mask <br><code>tutorial/how-to-create-a-clickable-mask</code> | `docs/tutorial/how-to-create-a-clickable-mask.mdx` | +17 bytes |
+| Layouts (version 10) <br><code>tutorial/layouts-v10</code> | `docs/tutorial/layouts-v10.mdx` | +5 bytes |
 | Admin Design Editor <br><code>tutorial/design-editor</code> | `docs/tutorial/design-editor.mdx` | 0 bytes |
 
 ### New in Help Scout (3)
@@ -335,7 +337,7 @@ Converted copies for comparison are under `data/markdown/` (not committed).
 
 # Help Scout → repo registry
 
-Generated 2026-12-18 from `data/markdown/` and `docs/`.
+Generated 2026-12-19 from `data/markdown/` and `docs/`.
 
 | State | Count |
 | --- | --- |
