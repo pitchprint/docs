@@ -1,13 +1,13 @@
-# Help Scout sync — run 77
+# Help Scout sync — run 78
 
 | | |
 | --- | --- |
-| When | `2026-12-20T05:57:26Z` |
+| When | `2026-12-21T06:59:08Z` |
 | Mode | **FULL RUN** (full run) |
 | Trigger | `schedule` |
 | Commit | `1fed87750c7b21fba9363f8692dd785315a0a080` |
 | Result | **failure** |
-| Run | https://github.com/pitchprint/docs/actions/runs/50588480604 |
+| Run | https://github.com/pitchprint/docs/actions/runs/50747309793 |
 
 ## Steps
 
@@ -42,7 +42,7 @@ Preflight passed.
 
 ```
 
-added 3 packages, and audited 4 packages in 326ms
+added 3 packages, and audited 4 packages in 382ms
 
 found 0 vulnerabilities
 ```
@@ -276,8 +276,8 @@ Sample — #25 "Frequently asked questions":
 > node scripts/convert-to-markdown.js
 
 Converted 137 articles into /home/runner/work/docs/docs/data/markdown
-  documentation/ — 27 pages
-  tutorial/ — 91 pages
+  documentation/ — 28 pages
+  tutorial/ — 90 pages
   api-reference/ — 19 pages
 Skipped 0 legacy article(s); 6 had no body content.
 Applied 37 section override(s) from scripts/sections.json.
@@ -306,7 +306,7 @@ Injected 5/5 video embed(s) from scripts/videos.json.
 > helpscout-docs-client@1.0.0 drift
 > node scripts/report-drift.js
 
-## Help Scout drift — 9 article(s) need attention
+## Help Scout drift — 7 article(s) need attention
 
 These changed in Help Scout. The published docs are hand-written and were **not** modified — port anything worth keeping by hand, then run `npm run baseline` to acknowledge.
 
@@ -319,16 +319,11 @@ These changed in Help Scout. The published docs are hand-written and were **not*
 | Layouts (version 10) <br><code>tutorial/layouts-v10</code> | `docs/tutorial/layouts-v10.mdx` | +5 bytes |
 | Admin Design Editor <br><code>tutorial/design-editor</code> | `docs/tutorial/design-editor.mdx` | 0 bytes |
 
-### New in Help Scout (4)
+### New in Help Scout (3)
 
 - **Colour Chain** — `documentation/colour-chain`
 - **Image Chain** — `documentation/image-chain`
 - **Item Chain** — `documentation/item-chain`
-- **Integrating Canvas Adjuster To A WordPress Store** — `tutorial/integrating-canvas-adjuster-to-a-wordpress-store-55`
-
-### Gone from Help Scout (1)
-
-- **How To Install PitchPrint On Odoo** — `documentation/how-to-install-pitchprint-on-odoo`
 
 Converted copies for comparison are under `data/markdown/` (not committed).
 ```
@@ -342,14 +337,14 @@ Converted copies for comparison are under `data/markdown/` (not committed).
 
 # Help Scout → repo registry
 
-Generated 2026-12-20 from `data/markdown/` and `docs/`.
+Generated 2026-12-21 from `data/markdown/` and `docs/`.
 
 | State | Count |
 | --- | --- |
 | Published | 129 |
-| Deliberately not publishing | 4 |
+| Deliberately not publishing | 5 |
 | Needs a decision | 0 |
-| **Untracked — would be proposed on the next sync** | **4** |
+| **Untracked — would be proposed on the next sync** | **3** |
 | Pages with no Help Scout article | 2 |
 
 ## Untracked
@@ -359,13 +354,13 @@ Not published, and no recorded decision. The next `npm run ingest -- --write` wo
 - **Colour Chain** — `documentation/colour-chain` *(new since the baseline)*
 - **Image Chain** — `documentation/image-chain` *(new since the baseline)*
 - **Item Chain** — `documentation/item-chain` *(new since the baseline)*
-- **Integrating Canvas Adjuster To A WordPress Store** — `tutorial/integrating-canvas-adjuster-to-a-wordpress-store-55` *(new since the baseline)*
 
 ## Deliberately not publishing
 
 Recorded in `scripts/unpublished.json`. The sync will never propose these.
 
 - **How to Install PitchPrint on EKM** — `documentation/how-to-install-pitchprint-on-ekm`
+- **How To Install PitchPrint On Odoo** — `documentation/how-to-install-pitchprint-on-odoo`
 - **How to install PitchPrint on WIX** — `documentation/how-to-install-pitchprint-on-wix`
 - **How To Install PitchPrint On Magento** — `documentation/magento-installation`
 - **Upgrading to Version 9** — `documentation/upgrading-to-version-9`
@@ -412,6 +407,7 @@ Normal for hand-authored pages. Anything unexpected here usually means an articl
 | How to install PitchPrint on BigCommerce | `documentation/how-to-install-pitchprint-on-bigcommerce` | published |
 | How to Install PitchPrint on ECWID | `documentation/how-to-install-pitchprint-on-ecwid` | published |
 | How to Install PitchPrint on EKM | `documentation/how-to-install-pitchprint-on-ekm` | not-publishing |
+| How To Install PitchPrint On Odoo | `documentation/how-to-install-pitchprint-on-odoo` | not-publishing |
 | How To Install PitchPrint On OpenCart | `documentation/how-to-install-pitchprint-on-opencart` | published |
 | How To Install PitchPrint On PrestaShop | `documentation/how-to-install-pitchprint-on-prestashop` | published |
 | How to Install Pitchprint on VB Media | `documentation/how-to-install-pitchprint-on-vb-media` | published |
@@ -482,7 +478,6 @@ Normal for hand-authored pages. Anything unexpected here usually means an articl
 | Page Count | `tutorial/how-to-use-page-count-module` | published |
 | Image Chain | `tutorial/image-chain` | published |
 | Integrating Canvas Adjuster To A WordPress Store | `tutorial/integrating-canvas-adjuster-to-a-wordpress-store` | published |
-| Integrating Canvas Adjuster To A WordPress Store | `tutorial/integrating-canvas-adjuster-to-a-wordpress-store-55` | UNTRACKED |
 | Integrating Canvas Adjuster To An OpenCart Store | `tutorial/integrating-canvas-adjuster-to-an-opencart-store` | published |
 | Item Chain | `tutorial/item-chain` | published |
 | Item Hooks | `tutorial/item-hooks` | published |
