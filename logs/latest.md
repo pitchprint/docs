@@ -1,13 +1,13 @@
-# Help Scout sync — run 86
+# Help Scout sync — run 87
 
 | | |
 | --- | --- |
-| When | `2026-12-29T07:56:18Z` |
+| When | `2026-12-30T07:42:41Z` |
 | Mode | **FULL RUN** (full run) |
 | Trigger | `schedule` |
 | Commit | `1fed87750c7b21fba9363f8692dd785315a0a080` |
 | Result | **failure** |
-| Run | https://github.com/pitchprint/docs/actions/runs/52476946334 |
+| Run | https://github.com/pitchprint/docs/actions/runs/52705195328 |
 
 ## Steps
 
@@ -42,7 +42,7 @@ Preflight passed.
 
 ```
 
-added 3 packages, and audited 4 packages in 561ms
+added 3 packages, and audited 4 packages in 418ms
 
 found 0 vulnerabilities
 ```
